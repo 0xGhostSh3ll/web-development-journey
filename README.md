@@ -5,5 +5,7 @@ My Cybersecurity Learning Repository.
 ## Topics
 - Linux
 - Networking
-- Python
-- Cybersecurity
+- Python/Language
+- GO/Language
+- C/Langauge
+- Assembly/Language
