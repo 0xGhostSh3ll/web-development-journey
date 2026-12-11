@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+#main-title {
+    color: darkblue;
+}
+
+#search {
+    padding: 10px;
+    width: 250px;
+}
+
+#student-list {
+    margin-top: 20px;
+}
+
+.student {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.name {
+    color: darkblue;
+}
+
+.score {
+    color: green;
+}
