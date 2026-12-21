@@ -1,0 +1,24 @@
+h1 {
+    color:red;
+}
+p {
+    color:black;
+}
+h2 {
+    color:green;
+}
+.title {
+    color:red;
+}
+.text {
+    color:blue;
+}
+#main {
+    color:purple;
+}
+#description {
+    color:green;
+}
+#subtitle {
+    color:orange;
+}
