@@ -377,4 +377,3 @@ CSS дээр:
 - Box бүрт өөр background color өг.
 - Box бүрт өөр margin өг.
 - Box бүрт өөр padding өг.
-- Box
