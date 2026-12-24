@@ -158,10 +158,3 @@ Attribute гэдэг нь HTML элементийн нэмэлт тохирго�
 - [x] mailto:
 - [x] tel:
 
----
-
-**Learning Progress:** HTML Basics - Lesson 1, 2, 3
-
-**Next Lesson:** HTML Images (`<img>`)
-
-**Goal:** Become a Web Developer and improve my Cyber Security skills.
