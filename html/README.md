@@ -1,160 +1,116 @@
-# HTML Learning Notes
 
-This repository contains my HTML learning notes, examples, and practice exercises.
 
-I am learning HTML from the basics and gradually improving my web development skills.
+# 🎯 What I Learned
 
----
+## 1. HTML Fundamentals
 
-## 1. Heading гэж юу вэ?
+- HTML-ийн үндсэн бүтэц ойлгох
+- `<!DOCTYPE html>` ашиглах
+- `<html>`, `<head>`, `<body>` element-үүдийн үүргийг ойлгох
+- Heading болон Paragraph ашиглах
+- HTML element болон tag-ийн ялгааг ойлгох
 
-Heading гэдэг нь вебсайтын гарчиг юм.
+## 2. Links & Images
 
-HTML-д нийт 6 түвшний гарчиг байдаг.
+- `<a>` ашиглан холбоос үүсгэх
+- `href`, `target` attributes ашиглах
+- `<img>` ашиглан зураг оруулах
+- `src`, `alt`, `width`, `height` ашиглах
+- Relative болон Absolute paths ойлгох
+- `<figure>`, `<figcaption>` ашиглах
+- `loading="lazy"` ойлгох
 
-```html
-<h1>Garchig 1</h1>
-<h2>Garchig 2</h2>
-<h3>Garchig 3</h3>
-<h4>Garchig 4</h4>
-<h5>Garchig 5</h5>
-<h6>Garchig 6</h6>
-```
+## 3. Text Formatting & Lists
 
-- `<h1>` - Хамгийн чухал гарчиг.
-- `<h2>` - Хоёр дахь түвшний гарчиг.
-- `<h3>` - Гурав дахь түвшний гарчиг.
-- `<h4>` - Дөрөв дэх түвшний гарчиг.
-- `<h5>` - Тав дахь түвшний гарчиг.
-- `<h6>` - Зургаа дахь түвшний гарчиг.
+- `<strong>`, `<b>` ашиглах
+- `<em>`, `<i>` ашиглах
+- `<mark>`, `<small>`, `<del>`, `<ins>` ашиглах
+- `<sub>`, `<sup>` ашиглах
+- `<ul>`, `<ol>`, `<li>` ашиглах
+- Nested Lists үүсгэх
+- `<dl>`, `<dt>`, `<dd>` ашиглах
 
-## 2. Paragraph гэж юу вэ?
+## 4. HTML Tables
 
-Paragraph гэдэг нь энгийн текст буюу догол мөр юм.
+- `<table>` ашиглах
+- `<tr>`, `<th>`, `<td>` ашиглах
+- `<thead>`, `<tbody>`, `<tfoot>` ашиглах
+- `<caption>` ашиглах
+- `colspan` болон `rowspan` ойлгох
 
-Үүнийг `<p>` tag ашиглан бичнэ.
+## 5. HTML Forms
 
-```html
-<p>Bi HTML surj baina.</p>
+- `<form>` үүсгэх
+- `<input>`-ийн төрөл бүрийг ашиглах
+- Text, Password, Email, Number, Date
+- Checkbox болон Radio
+- File Input
+- `<label>` болон `for` ашиглах
+- `required`, `placeholder`, `name` ашиглах
+- Submit Button үүсгэх
+- Frontend Form болон Backend-ийн холбоог ойлгох
 
-<p>OSWA OSWE</p>
-```
+## 6. Semantic HTML
 
-`<p>` tag нь текстийг тусдаа догол мөр болгон харуулдаг.
+- `<header>`
+- `<nav>`
+- `<main>`
+- `<section>`
+- `<article>`
+- `<aside>`
+- `<footer>`
+- Semantic болон Non-semantic HTML-ийн ялгааг ойлгох
 
-## 3. `<br>` гэж юу вэ?
+## 7. Audio, Video & Iframes
 
-`<br>` нь текстийг дараагийн мөрөнд шилжүүлдэг.
+- `<audio>` ашиглах
+- `<video>` ашиглах
+- `<source>` ашиглах
+- `controls`, `autoplay`, `muted`, `loop` ашиглах
+- `preload` ойлгох
+- `<iframe>` ашиглах
+- YouTube Video Embed хийх
+- Google Maps Embed хийх
 
-Жишээ:
+## 8. HTML Attributes
 
-```html
-<p>
-    Sain baina uu! <br>
-    Namaig Zytrax gedeg. <br>
-    Bi Cyber Security eer surdag.
-</p>
-```
+- `id` болон `class`-ийн ялгаа
+- `href`, `src`, `alt`, `title` ашиглах
+- `target` ашиглах
+- Inline `style` ойлгох
+- Boolean Attributes ашиглах
+- `required`, `disabled`, `checked`, `readonly` ойлгох
 
-`<br>` ашигласнаар нэг paragraph дотор текстийг олон мөр болгон харуулж болно.
+## 9. Meta Tags & SEO
 
-## 4. `<a>` гэж юу вэ?
+- `<meta charset="UTF-8">`
+- Viewport Meta Tag
+- Description Meta Tag
+- Author Meta Tag
+- Robots Meta Tag
+- Open Graph Meta Tags
+- SEO-ийн үндсэн ойлголт
 
-HTML дээр Link буюу холбоос үүсгэхдээ `<a>` tag ашигладаг.
+## 10. Accessibility
 
-Жишээ:
+- Accessibility гэж юу болох
+- Screen Reader-ийн үндсэн ойлголт
+- Зурагт `alt` ашиглах
+- Form Accessibility
+- Keyboard Navigation
+- Semantic HTML-ийн ач холбогдол
+- Video Captions болон `<track>` ашиглах
+- ARIA-ийн үндсэн ойлголт
 
-```html
-<a href="https://www.google.com">Google</a>
-```
+## 11. HTML Best Practices
 
-Тайлбар:
+- HTML-ийн зөв бүтэц ашиглах
+- Зөв Indentation хийх
+- Class болон ID-д ойлгомжтой нэр өгөх
+- HTML, CSS, JavaScript файлуудыг тусад нь зохион байгуулах
+- HTML Comments ашиглах
+- Folder Structure үүсгэх
+- W3C Validator ашиглан HTML код шалгах
 
-- `<a>` - Холбоос үүсгэх tag.
-- `href` - Холбоос очих хаягийг заана.
-- `https://www.google.com` - Очих вебсайтын хаяг.
-- `Google` - Хэрэглэгчид харагдах текст.
-- `</a>` - Холбоосыг хаана.
 
-### href гэж юу вэ?
-
-`href` бол HTML Attribute юм.
-
-Attribute гэдэг нь HTML элементийн нэмэлт тохиргоо юм.
-
-## 5. target="_blank" гэж юу вэ?
-
-Энэ Attribute нь холбоос дээр дарахад шинэ tab нээхэд ашиглагдана.
-
-Жишээ:
-
-```html
-<a href="https://www.google.com" target="_blank">
-    Google
-</a>
-```
-
-### target-ийн төрлүүд
-
-| Attribute | Үйлдэл |
-|---|---|
-| `target="_self"` | Одоогийн tab дээр нээнэ. |
-| `target="_blank"` | Шинэ tab дээр нээнэ. |
-
-## 6. mailto: гэж юу вэ?
-
-`mailto:` нь имэйл хаяг руу холбоос үүсгэдэг.
-
-Жишээ:
-
-```html
-<a href="mailto:example@gmail.com">
-    Send Email
-</a>
-```
-
-Үүн дээр дарахад төхөөрөмжийн тохируулсан имэйл програм нээгдэнэ.
-
-## 7. tel: гэж юу вэ?
-
-`tel:` нь утасны дугаар руу холбоос үүсгэдэг.
-
-Жишээ:
-
-```html
-<a href="tel:+97699112233">
-    Call Me
-</a>
-```
-
-Дэмждэг төхөөрөмж дээр дарахад тухайн дугаар руу залгах боломжтой.
-
----
-
-## HTML Tag and Attribute Summary
-
-| Tag / Attribute | Үүрэг |
-|---|---|
-| `<h1>` - `<h6>` | Гарчиг үүсгэнэ. |
-| `<p>` | Paragraph үүсгэнэ. |
-| `<br>` | Дараагийн мөрөнд шилжүүлнэ. |
-| `<a>` | Холбоос үүсгэнэ. |
-| `href` | Очих хаягийг заана. |
-| `target="_blank"` | Шинэ tab нээнэ. |
-| `target="_self"` | Одоогийн tab дээр нээнэ. |
-| `mailto:` | Имэйл холбоос үүсгэнэ. |
-| `tel:` | Утасны холбоос үүсгэнэ. |
-
----
-
-## What I Have Learned
-
-- [x] HTML Heading
-- [x] HTML Paragraph
-- [x] HTML Line Break
-- [x] HTML Links
-- [x] HTML Attributes
-- [x] target="_blank"
-- [x] mailto:
-- [x] tel:
 
